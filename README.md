@@ -2,23 +2,23 @@
 
 ### Fitness Club Website
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/home.png](https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/home.png)" alt="FITNIX Homepage" width="100%">
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/home.png" alt="FITNIX Homepage" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Train Hard. Stay Strong.\</strong>
-\</p>
+<p align="center">
+  <strong>Train Hard. Stay Strong.</strong>
+</p>
 
-\<p align="center">
-&#x20; A modern digital experience designed for fitness enthusiasts.
-\</p>
+<p align="center">
+  A modern digital experience designed for fitness enthusiasts.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://fitnixproject.vercel.app/](https://fitnixproject.vercel.app/)">Live Website\</a> |
-&#x20; \<a href="[https://github.com/RedaMhd/FitNixProject](https://github.com/RedaMhd/FitNixProject)">GitHub Repository\</a> |
-&#x20; \<a href="[https://github.com/RedaMhd/ycd_formation/tree/main/FITNIX/screenshots](https://github.com/RedaMhd/ycd_formation/tree/main/FITNIX/screenshots)">Screenshots\</a>
-\</p>
+<p align="center">
+  <a href="https://fitnixproject.vercel.app/">Live Website</a> |
+  <a href="https://github.com/RedaMhd/FitNixProject">GitHub Repository</a> |
+  <a href="https://github.com/RedaMhd/ycd_formation/tree/main/FITNIX/screenshots">Screenshots</a>
+</p>
 
 ---
 
@@ -82,9 +82,9 @@ FITNIX is organized into five main pages, each serving a specific purpose.
 
 ### 4.1 Home Page
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/home.png](https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/home.png)" alt="FITNIX Home Page" width="100%">
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/home.png" alt="FITNIX Home Page" width="100%">
+</p>
 
 The homepage serves as the main entry point to the website.
 
@@ -99,9 +99,9 @@ It introduces the FITNIX brand through:
 
 ### 4.2 Programs & Memberships
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/programs.png](https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/programs.png)" alt="FITNIX Programs Page" width="100%">
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/programs.png" alt="FITNIX Programs Page" width="100%">
+</p>
 
 This page presents the available training categories and membership options.
 
@@ -126,9 +126,9 @@ Each plan has its own pricing presentation and list of included services.
 
 ### 4.3 Gallery
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/gallery.png](https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/gallery.png)" alt="FITNIX Gallery Page" width="100%">
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/gallery.png" alt="FITNIX Gallery Page" width="100%">
+</p>
 
 The gallery provides a visual presentation of the fitness environment, equipment, and activities.
 
@@ -136,7 +136,9 @@ Its purpose is to strengthen the website's visual identity and give visitors a b
 
 ### 4.4 About Us
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/about.png](https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/about.png)" alt="FITNIX About Page" width="100%"> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/about.png" alt="FITNIX About Page" width="100%">
+</p>
 
 The About page introduces the FITNIX identity, its approach to fitness, and the values behind the brand.
 
@@ -144,9 +146,9 @@ It focuses on the club's vision, training philosophy, and commitment to building
 
 ### 4.5 Contact
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/contact.png](https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/contact.png)" alt="FITNIX Contact Page" width="100%">
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RedaMhd/ycd_formation/main/FITNIX/screenshots/contact.png" alt="FITNIX Contact Page" width="100%">
+</p>
 
 The contact page provides visitors with a dedicated interface for communication.
 
@@ -316,7 +318,9 @@ Potential improvements for a future version include:
 ## 12. Team & Collaboration
 
 **Squad:** Silver Opossums
+
 **Organization:** YouCode
+
 **Project Type:** Collaborative Web Development Project
 
 ### Team Members
@@ -341,10 +345,10 @@ The project was developed collaboratively by the Silver Opossums team as part of
 
 ---
 
-\<p align="center">
-&#x20; \<strong>FITNIX — Train Hard. Stay Strong.\</strong>
-\</p>
+<p align="center">
+  <strong>FITNIX — Train Hard. Stay Strong.</strong>
+</p>
 
-\<p align="center">
-&#x20; Designed and developed as a YouCode web development project.
-\</p>
+<p align="center">
+  Designed and developed as a YouCode web development project.
+</p>
